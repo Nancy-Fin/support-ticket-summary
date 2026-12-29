@@ -1,0 +1,16 @@
+ticket_id,category,status,resolution_hours
+1001,Billing,Resolved,4
+1002,Delivery,Resolved,24
+1003,Delivery,Open,
+1004,Product Question,Resolved,2
+1005,Billing,Resolved,6
+1006,Refund,Resolved,48
+1007,Delivery,Resolved,18
+1008,Product Question,Open,
+1009,Billing,Resolved,3
+1010,Refund,Open,
+1011,Delivery,Resolved,30
+1012,Product Question,Resolved,1
+1013,Billing,Open,
+1014,Refund,Resolved,36
+1015,Delivery,Resolved,12
